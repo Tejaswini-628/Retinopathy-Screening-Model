@@ -1,0 +1,4 @@
+backend/model/*.pth
+node_modules/
+__pycache__/
+.env
